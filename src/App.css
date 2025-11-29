@@ -1,0 +1,220 @@
+/* index.css - Minimalist & Clean Styling */
+
+:root {
+  /* Minimalist Color Palette */
+  --color-primary: #007bff; /* SPU Blue */
+  --color-secondary: #6c757d; /* Gray */
+  --color-background: #ffffff;
+  --color-surface: #f8f9fa; /* Light Gray for sections/cards */
+  --color-text-dark: #212529;
+  --color-text-light: #495057;
+  --color-border: #e9ecef;
+  --spacing-unit: 8px;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-background);
+  color: var(--color-text-dark);
+  line-height: 1.6;
+}
+
+#root {
+  max-width: 1300px; /* เพิ่มความกว้างเล็กน้อย */
+  margin: 0 auto;
+  padding: 0; /* ลบ padding ออกจาก root */
+  text-align: center;
+}
+
+/* --- Header Styling --- */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05); /* subtle shadow */
+  background-color: var(--color-background);
+}
+
+.header-container img {
+  height: 40px;
+}
+
+.header-container span {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  flex-grow: 1; /* ให้ยึดพื้นที่ */
+  text-align: left; /* ชิดซ้าย */
+  margin-left: 15px; /* เว้นระยะจาก logo */
+}
+
+/* --- Main Section Styling --- */
+.main-reservation-section {
+  display: flex;
+  align-items: center;
+  padding: 5rem 2rem;
+  text-align: left;
+  gap: 40px;
+  background-color: var(--color-surface); /* พื้นหลังอ่อนๆ */
+}
+
+.main-left {
+  flex: 1;
+  max-width: 50%;
+}
+
+.main-left h1 {
+  font-size: 3rem;
+  margin-top: 0;
+  color: var(--color-text-dark);
+  line-height: 1.2;
+}
+
+.main-left p {
+  font-size: 1.1rem;
+  color: var(--color-text-light);
+}
+
+.sign-in-btn, .sign-up-btn {
+  /* ใช้สไตล์ที่ใกล้เคียงกับ Button Component เพื่อความสอดคล้อง */
+  padding: 12px 30px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  margin-right: 15px;
+  font-weight: 600;
+}
+
+.sign-in-btn {
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  border: 1px solid var(--color-primary);
+}
+
+.sign-in-btn:hover {
+  background-color: #0056b3; /* Darker Blue */
+}
+
+.sign-up-btn {
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+}
+
+.sign-up-btn:hover {
+  background-color: var(--color-primary);
+  color: var(--color-background);
+}
+
+.main-image-container {
+  flex: 1;
+  max-width: 50%;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.main-image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- Feature Section Styling (FeatureBox is inline, but section needs styling) --- */
+.feature-and-info-section {
+  padding: 40px 2rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* --- Support Section Styling --- */
+.support-section {
+  background-color: var(--color-surface); /* พื้นหลังอ่อนๆ */
+  padding: 60px 2rem;
+  text-align: left;
+}
+
+.support-content-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 50px;
+}
+
+.support-left {
+  flex: 1;
+}
+
+.support-left h5 {
+  color: var(--color-primary);
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  margin-bottom: var(--spacing-unit);
+}
+
+.support-left h2 {
+  font-size: 2.2rem;
+  color: var(--color-text-dark);
+  margin-top: 0;
+}
+
+.support-grid {
+  flex: 1.2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.support-box {
+  padding: 25px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.support-box:hover {
+  transform: translateY(-5px);
+}
+
+.support-box h4 {
+  margin-top: 0;
+  font-size: 1.1rem;
+  color: var(--color-text-dark);
+}
+
+.support-box p {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: var(--color-text-light);
+}
+
+.box-blue {
+  background-color: var(--color-primary);
+  color: var(--color-background);
+}
+.box-blue h4, .box-blue p {
+  color: var(--color-background);
+}
+
+.box-gray {
+  background-color: var(--color-border);
+}
+
+.box-light-blue {
+  background-color: rgba(0, 123, 255, 0.1); /* Light Primary */
+}
+.box-light-blue h4 {
+    color: var(--color-primary);
+}
+
+/* --- Footer Styling --- */
+.footer-container {
+  padding: 20px 2rem;
+  background-color: var(--color-text-dark);
+  color: var(--color-surface);
+  font-size: 0.9rem;
+}
